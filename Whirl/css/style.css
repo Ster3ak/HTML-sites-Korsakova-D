@@ -1,0 +1,227 @@
+@font-face {
+    font-family: "Fraunces";
+    src: url(../fonts/Fraunces.ttf);
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url(../fonts/Inter-Regular.otf);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.container {
+    max-width: 1130px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: white;
+    width: 100%;
+}
+
+.header-block {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    font-family: "Inter";
+    font-size: 15px;
+}
+
+nav {
+    display: flex;
+    margin: 0 auto 0 39px;
+    gap: 24px;
+}
+
+nav a {
+    color: #33383F;
+}
+
+.buttons-nav {
+   gap: 11px;
+   font-family: "Inter";
+}
+
+.btn1 {
+    color: #0070A0;
+    padding: 7px 20px ;
+}
+
+.btn2 {
+    color: #FFFFFF;
+    padding: 7px 20px ;
+    background-color: #0070A0;
+    border: 1px solid #0870A0;
+}
+
+.btn2:hover {
+    color: #0070A0;
+    padding: 7px 20px ;
+    background-color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 78px 0 118px 0;
+}
+
+.main-text {
+    display: flex;
+    flex-direction: column;
+    width: 525px;
+    height: 341px;
+    letter-spacing: 0.2px;
+}
+
+.main-text h1 {
+    font-family: 'Fraunces';
+    font-size: 58px;
+    font-weight: 500;
+    line-height: 64px;
+    color: #1F1F1F;
+}
+
+.main-text p {
+    width: 351px;
+    height: 90px;
+    font-family: 'Inter';
+    font-size: 20px;
+    line-height: 30px;
+    color: #1F1F1F;
+    margin: 24px 0 40px 0;
+}
+
+.buttons-main {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    font-size: 17px;
+    line-height: 27px;
+    letter-spacing: 0.2px;
+    font-family: 'Inter' ;
+}
+.btn-main1 {
+    color: #FFFFFF;
+    padding: 10px 32px ;
+    background-color: #0070A0;
+    border: 1px solid #0870A0;
+}
+
+.btn-main1:hover {
+    color: #0070A0;
+    padding: 10px 32px ;
+    background-color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+}
+
+.btn-main2 {
+    color: #0070A0;
+    margin-left: 24px;
+}
+
+.btn-main-img {
+   margin-left: 5px;
+}
+
+.partners {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.partners p {
+    font-family: 'Inter';
+    font-size: 24px;
+    line-height: 37px;
+    letter-spacing: 0.2px;
+    color: #1F1F1F;
+}
+
+.partners-logo {
+    display: flex;
+    gap: 62px;
+    height: 30px;
+    margin-top: 24px;
+}
+
+.prtnr-logo2 {
+    height: 25px;
+}
+
+.prtnr-logo3 {
+    height: 25px;
+}
+
+.pros img {
+    margin-bottom: 5px;
+}
+.pros {
+    width: 100%;
+    height: 250px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin: 153px auto 30px auto ;
+    letter-spacing: 0.2px;
+    color: #1F1F1F;
+    gap: 64px;
+}
+
+.pros1 {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 9px;
+    background-color: #FAEA73;
+    padding: 37px 32px;
+}
+
+.pros h2 {
+    font-family: 'Fraunces';
+    font-size: 25px;
+    line-height: 31px;
+    font-weight: 500;
+    margin-bottom: 2px;
+}
+
+.pros p {
+    width: 287px;
+    font-family: 'Inter';
+    font-size: 15px;
+    line-height: 24px;
+    font-weight: 500;
+}
+
+.pros2 {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 9px;
+    background-color: #CCEFF6;
+    padding: 37px 32px;
+}
+
+.pros3 {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 9px;
+    background-color: #F7CEDC;
+    padding: 37px 32px;
+}

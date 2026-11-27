@@ -1,0 +1,563 @@
+/* https://www.figma.com/design/Q4aCCcSTEsCW4yCVcp3rXw/%D0%AD%D0%BA%D0%BE%D0%B4%D0%BE%D0%BC-%D0%BB%D0%BE%D0%B3%D0%BE?m=auto&t=D5MlpmjgCyi5DLlb-6 */
+
+@font-face {
+    font-family: 'DidactGothi';
+    src: url(../fonts/DidactGothi.ttf);
+}
+
+@font-face {
+    font-family: 'MPLUSRounded';
+    src: url(../fonts/MPLUSRounded.ttf);
+}
+
+@font-face {
+    font-family: 'GreatVibes';
+    src: url(../fonts/GreatVibes.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+body {
+    background-color: #f7f4ec;
+    color: #192808;
+    font-size: 18px;
+    font-family: 'MPLUSRounded';
+}
+
+.bttn {
+    display: inline-block;
+    font-size: 16px;
+    text-align: center;
+    cursor: pointer;
+    background-color: #548719;
+    color: white;
+    border: 2px solid #548719;
+    border-radius: 30px;
+    padding: 12px 28px;
+    font-family: 'MPLUSRounded';
+
+}
+
+.bttn:hover {
+    border: 2px solid #548719;
+    background-color: transparent;
+    color: #548719;
+    transform: translateY(-3px);
+}
+
+.bttn_two {
+    display: inline-block;
+    text-align: center;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: transparent;
+    border: 2px solid #548719;
+    border-radius: 30px;
+    padding: 12px 28px;
+    font-family: 'MPLUSRounded';
+    color: #548719;
+}
+
+.bttn_two:hover {
+    border: 2px solid #548719;
+    background-color: #548719;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.title {
+    font-family: 'DidactGothi';
+    font-size: 40px;
+    margin-bottom: 40px;
+    color: #192808;
+}
+
+/* header starts */
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    background-color: #f7f4ec;
+}
+
+header::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 4px;
+    background-color: #548719;
+    margin-top: 10px;
+    border-radius: 2px;
+}
+
+.header_box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+}
+
+header img {
+    height: 60px;
+    width: auto;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.nav_number {
+    margin-right: 10px;
+    font-family: 'MPLUSRounded';
+    font-size: 18px;
+    color: #192808;
+}
+
+.nav_number:hover {
+    color: #548719;
+}
+
+/* header ends  */
+
+/* main starts */
+main {
+    padding: 170px 0 100px 0;
+    margin: 100px auto
+        /* linear-gradient(to bottom, #eef2e6, #f7f4ec); */
+}
+
+.main_box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.main_text {
+    width: 560px;
+}
+
+.main_text h1 {
+    font-family: 'GreatVibes';
+    font-size: 96px;
+    color: #548719;
+}
+
+.main_text h2 {
+    font-family: 'MPLUSRounded';
+    font-size: 32px;
+    margin: 10px 0 20px 0;
+}
+
+.main_text p {
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+
+.main_box img {
+    width: 500px;
+}
+
+/* main ends */
+
+/* catalog starts  */
+.catalog {
+    padding: 80px 0 200px 0;
+}
+
+.catalog_box input {
+    display: none;
+}
+
+.catalog_filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.catalog_filter label {
+    padding: 10px 24px;
+    border: 2px solid #548719;
+    color: black;
+    background-color: transparent;
+    border-radius: 30px;
+    font-family: 'MPLUSRounded';
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.catalog_filter label:hover {
+    background-color: #dfe8d6;
+}
+
+#all:checked~.catalog_filter label[for="all"],
+#chem:checked~.catalog_filter label[for="chem"],
+#food:checked~.catalog_filter label[for="food"],
+#clean:checked~.catalog_filter label[for="clean"] {
+    background-color: #548719;
+    color: white;
+}
+
+#chem:checked~.catalog_cards .card:not(.chem),
+#food:checked~.catalog_cards .card:not(.food),
+#clean:checked~.catalog_cards .card:not(.clean) {
+    display: none;
+}
+
+.catalog_cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 380px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 24px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 32px rgba(41, 124, 33, 0.18);
+}
+
+.card img {
+    height: 340px;
+    border-radius: 16px;
+}
+
+.card h2 {
+    font-family: 'DidactGothi';
+    font-size: 22px;
+    margin: 20px 0 8px 0;
+}
+
+.card h3 {
+    font-size: 16px;
+    color: #46524ab0;
+    margin-bottom: 16px;
+}
+
+.card p {
+    font-family: 'MPLUSRounded';
+    font-size: 24px;
+    font-weight: 800;
+    color: #b9703f;
+    margin: auto 0 16px 0;
+}
+
+/* pros starts */
+.pros {
+    padding: 150px 0;
+    background-color: #5d7a4f;
+}
+
+.pros .title {
+    text-align: center;
+    color: white;
+}
+
+.pros_cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.pros_card {
+    position: relative;
+    flex: 1;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.pros_card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pros_card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    background-color: rgba(49, 74, 47, 0.55);
+}
+
+.pros_text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+    padding: 0 30px 40px 30px;
+    text-align: center;
+    color: white;
+    font-family: 'MPLUSRounded';
+}
+
+.pros_text h3 {
+    padding-bottom: 14px;
+    border-bottom: 1px solid white;
+    font-size: 22px;
+    font-family: 'DidactGothi';
+}
+
+.pros_text p {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    font-size: 18px;
+}
+
+.pros_card:hover .pros_text p {
+    max-height: 150px;
+    margin-top: 14px;
+    opacity: 1;
+}
+
+/* pros ends */
+
+/* reviews starts */
+.reviews {
+    padding: 180px 0;
+}
+
+.slider {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.slider input {
+    display: none;
+}
+
+.slider_box {
+    display: flex;
+    width: 200%;
+    transition: 0.5s;
+}
+
+.slide {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    padding: 10px 20px 60px 20px;
+}
+
+.review {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    height: 280px;
+    width: 360px;
+    padding: 24px;
+    border-radius: 20px;
+    background-color: white;
+}
+
+.review:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 32px rgba(41, 124, 33, 0.18);
+}
+
+.review_head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.review_ava {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    min-width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: #548719;
+    color: white;
+    font-family: 'MPLUSRounded';
+    font-size: 20px;
+}
+
+.review_stars {
+    font-size: 20px;
+    color: #f8bb40;
+}
+
+.review_info h3 {
+    font-family: 'MPLUSRounded';
+    font-size: 16px;
+}
+
+.review_info span {
+    font-size: 16px;
+    color: #9bb89c;
+}
+
+.review_text {
+    font-size: 16px;
+}
+
+.slider_nav {
+    position: absolute;
+    left: 50%;
+    bottom: 20px;
+    z-index: 3;
+    display: flex;
+    gap: 10px;
+    transform: translate(-50%);
+}
+
+.slider_nav label {
+    width: 40px;
+    height: 10px;
+    background-color: #9bb89c;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.slider_nav label:hover {
+    opacity: 1;
+}
+
+#r1:checked~.slider_box {
+    margin-left: 0;
+}
+
+#r2:checked~.slider_box {
+    margin-left: -100%;
+}
+
+#r1:checked~.slider_nav label[for="r1"],
+#r2:checked~.slider_nav label[for="r2"] {
+    background-color: #548719;
+    opacity: 1;
+}
+
+/* reviews ends */
+
+/* phone starts */
+.phone {
+    padding: 170px 0;
+    background-color: #5d7a4f;
+    color: white;
+}
+
+.phone_box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.phone_text {
+    width: 520px;
+}
+
+.phone_text .title {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.phone_text p {
+    font-size: 22px;
+}
+
+.phone_box form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 460px;
+    padding: 40px;
+    border-radius: 24px;
+    background-color: #f7f4ec;
+    color: #5d7a4f;
+}
+
+.phone_box form label {
+    font-family: 'MPLUSRounded';
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.form_check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 400;
+}
+
+.inp_txt {
+    padding: 14px 16px;
+    border: 1px solid #548719;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* phone ends */
+
+/* contacts starts */
+.contacts {
+    padding: 170px 0;
+}
+
+.contacts_box {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.contacts_info {
+    width: 400px;
+}
+
+.contacts_info h3 {
+    font-family: 'MPLUSRounded';
+    font-size: 24px;
+    color: #548719;
+    margin: 20px 0 6px 0;
+}
+
+.contacts_info p,
+.contacts_info a {
+    font-size: 20px;
+    color: #1f3515;
+}
+
+.contacts_box img {
+    width: 700px;
+    height: 420px;
+    border: 6px solid #54871970;
+    border-radius: 24px;
+}
+
+/* contacts ends */

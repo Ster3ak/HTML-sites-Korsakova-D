@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My-Giro</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" href="assets/img/logo/logo.svg" type="image/x-icon">
+</head>
+
+<body>
+    <!-- header starts  -->
+
+    <header>
+        <div class="header_box container">
+            <div class="header_name">
+                <img src="assets/img/logo/logo.svg" alt="logo">
+            </div>
+            <nav>
+                <a href="#main">Главная</a>
+                <a href="#catalog">Каталог</a>
+                <a href="#about">О Нас</a>
+            </nav>
+            <div class="nav_number">
+                <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                <a class="bttn" href="#">ЗАКАЗАТЬ ЗВОНОК</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- header ends  -->
+
+    <!-- main starts  -->
+
+    <main id="main">
+        <div class="slider">
+
+            <input type="radio" name="r" id="r1" checked>
+            <input type="radio" name="r" id="r2">
+            <input type="radio" name="r" id="r3">
+            <input type="radio" name="r" id="r4">
+
+            <div class="slider_box">
+                <div class="slide s1">
+                    <img src="assets/img/main/main1.jpg" alt="">
+                    <div class="slide_box container">
+                        <h1>Двигайся<br>Быстрее<br>Пробок</h1>
+                        <p>Доставка за 1 день по всему мегаполису</p>
+                        <a class="slide_bttn" href="#catalog">Смотреть каталог</a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="assets/img/main/main2.jpg" alt="">
+                    <div class="slide_box container">
+                        <h1>Гарантия<br>12 месяцев<br>Без хлопот</h1>
+                        <p>Бесплатно чиним и меняем батареи и моторы</p>
+                        <a class="slide_bttn" href="#catalog">Смотреть каталог</a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="assets/img/main/main3.jpg" alt="">
+                    <div class="slide_box container">
+                        <h1>Платите<br>Частями<br>Без процентов</h1>
+                        <p>Рассрочка на любой гироскутер и самокат</p>
+                        <a class="slide_bttn" href="#catalog">Смотреть каталог</a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="assets/img/main/main5.jpg" alt="">
+                    <div class="slide_box container">
+                        <h1>Сервис<br>Рядом<br>Всегда</h1>
+                        <p>Обслуживаем технику в нашем центре бесплатно</p>
+                        <a class="slide_bttn" href="#catalog">Смотреть каталог</a>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="slider_nav">
+                <label for="r1"></label>
+                <label for="r2"></label>
+                <label for="r3"></label>
+                <label for="r4"></label>
+            </nav>
+
+        </div>
+    </main>
+    <!-- main ends -->
+
+    <!-- features starts -->
+    <section class="features" id="features">
+        <div class="features_box container">
+            <h2 class="title">Какой транспорт выбрать</h2>
+            <div class="features_cards">
+                <div class="feature_card">
+                    <h3>Гироскутеры</h3>
+                    <p>Компактные, управляются наклоном корпуса. Помещаются в багажник и под стол в офисе.</p>
+                </div>
+                <div class="feature_card">
+                    <h3>Электросамокаты</h3>
+                    <p>Складываются за секунду, едут до 40 км на одном заряде. Лучший выбор для поездок до работы.</p>
+                </div>
+                <div class="feature_card">
+                    <h3>Сигвеи</h3>
+                    <p>Устойчивая платформа и руль-стойка. Едут стоя, подходят для длинных прогулок по городу.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- features ends -->
+
+    <!-- catalog starts -->
+    <section class="catalog" id="catalog">
+        <div class="catalog_box container">
+            <h2 class="title">Каталог</h2>
+
+            <input type="radio" name="catalog_filter" id="all" checked>
+            <input type="radio" name="catalog_filter" id="giro">
+            <input type="radio" name="catalog_filter" id="scooter">
+            <input type="radio" name="catalog_filter" id="segway">
+
+            <div class="catalog_filter">
+                <label for="all">Всё</label>
+                <label for="giro">Гироскутеры</label>
+                <label for="scooter">Электросамокаты</label>
+                <label for="segway">Сигвеи</label>
+            </div>
+
+            <div class="catalog_cards">
+                <div class="card giro">
+                    <img src="assets/img/catalog/images.jpg" alt="">
+                    <span class="card_type">Гироскутер</span>
+                    <h3>Giro Mini 6.5</h3>
+                    <p>12 990 ₽</p>
+                    <button class="bttn">Заказать</button>
+                </div>
+                <div class="card giro">
+                    <img src="assets/img/catalog/catalog2.jpg" alt="">
+                    <span class="card_type">Гироскутер</span>
+                    <h3>Giro Pro 10</h3>
+                    <p>18 490 ₽</p>
+                    <button class="bttn">Заказать</button>
+                </div>
+
+                <div class="card scooter">
+                    <img src="assets/img/catalog/ctalog3.jpg" alt="">
+                    <span class="card_type">Электросамокат</span>
+                    <h3>City Rider 350</h3>
+                    <p>24 900 ₽</p>
+                    <button class="bttn">Заказать</button>
+                </div>
+                <div class="card scooter">
+                    <img src="assets/img/catalog/ctalog4.jpg" alt="">
+                    <span class="card_type">Электросамокат</span>
+                    <h3>City Rider Max</h3>
+                    <p>39 900 ₽</p>
+                    <button class="bttn">Заказать</button>
+                </div>
+
+                <div class="card segway">
+                    <img src="assets/img/catalog/ctalog5.jpg" alt="">
+                    <span class="card_type">Сигвей</span>
+                    <h3>Segway Walker</h3>
+                    <p>32 500 ₽</p>
+                    <button class="bttn">Заказать</button>
+                </div>
+                <div class="card segway">
+                    <img src="assets/img/catalog/ctalog6.jpg" alt="">
+                    <span class="card_type">Сигвей</span>
+                    <h3>Segway Urban</h3>
+                    <p>47 000 ₽</p>
+                    <button class="bttn">Заказать</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- catalog ends -->
+
+    <!-- team starts -->
+    <section class="team" id="team">
+        <div class="team_box container">
+            <h2 class="title">Наша команда</h2>
+            <div class="team_cards">
+                <div class="team_card">
+                    <img src="assets/img/team/team1.jpg" alt="Мария Алексеевна">
+                    <h3>Мария Алексеевна</h3>
+                    <p>Гироскутеры. Опыт 4 года</p>
+                </div>
+                <div class="team_card">
+                    <img src="assets/img/team/team2.jpg" alt="Анастасия Козлова">
+                    <h3>Анастасия Козлова</h3>
+                    <p>Электросамокаты. Опыт 3 года</p>
+                </div>
+                <div class="team_card">
+                    <img src="assets/img/team/team3.jpg" alt="Игорь Маляров">
+                    <h3>Игорь Маляров</h3>
+                    <p>Сигвеи и сервис. Опыт 6 лет</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- team ends -->
+
+    <!-- info starts -->
+    <section class="info" id="info">
+        <div class="info_box container">
+            <img src="assets/img/info/info1.jpg" alt="">
+            <div class="info_text">
+                <h2 class="title">Городская мобильность: как обогнать пробки</h2>
+                <p>Электротранспорт — самый быстрый способ преодолеть «последнюю милю»: от метро до офиса и обратно без
+                    парковки и стояния в заторах.</p>
+                <h3>Как выбрать</h3>
+                <p>Для коротких поездок и прогулок подойдёт гироскутер, для ежедневных маршрутов до 20 км —
+                    электросамокат, а для долгих поездок и подъёмов — сигвей с мощным мотором.</p>
+                <h3>Безопасность в пути</h3>
+                <p>Носите шлем, используйте светоотражатели в тёмное время суток, держите дистанцию с пешеходами и
+                    заряжайте устройство только штатным адаптером.</p>
+                <h3>Уход за техникой</h3>
+                <p>Не разряжайте аккумулятор «в ноль», храните технику при комнатной температуре и раз в сезон проходите
+                    бесплатное техобслуживание в нашем сервисе.</p>
+            </div>
+        </div>
+    </section>
+    <!-- info ends -->
+
+    <!-- about starts -->
+    <section class="about" id="about">
+        <div class="about_box container">
+            <div class="about_text">
+                <h2 class="title">О компании My-Giro</h2>
+                <p>My-Giro — магазин городского электротранспорта. Мы продаём гироскутеры, электросамокаты и сигвеи,
+                    проводим бесплатный тест-драйв в шоуруме и обслуживаем технику в собственном сервисе.</p>
+                <p>Наша задача — чтобы каждый нашёл транспорт под свой маршрут: консультанты подберут модель, доставят
+                    её за 1 день по мегаполису и дадут гарантию 12 месяцев.</p>
+                <p>Подпишитесь на рассылку, чтобы первыми узнавать о новых моделях, акциях и персональных предложениях.
+                </p>
+            </div>
+            <div class="form_box">
+                <h3>Подписка на рассылку</h3>
+                <p>Оставьте контакты — пришлём акции и персональные предложения.</p>
+                <form action="#">
+                    <div class="form_field">
+                        <label for="name">Ваше имя</label>
+                        <input type="text" id="name" class="inp_txt" required>
+                    </div>
+                    <div class="form_field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" class="inp_txt" required>
+                    </div>
+                    <label class="form_check"><input type="checkbox" required> Я согласен с условиями рассылки</label>
+                    <button type="submit" class="bttn">Подписаться</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- about ends -->
+
+</body>
+
+</html>
