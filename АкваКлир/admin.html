@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель: услуги — АкваКлир</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/fish1.jpg" type="image/svg+xml">
+</head>
+
+<body class="page-admin role_admin">
+    <div id="header-placeholder"></div>
+
+    <!-- main starts -->
+    <main>
+        <section class="admin section">
+            <div class="admin_box container">
+                <div id="sidebar-placeholder"></div>
+
+                <div class="admin_content">
+                    <div class="stats">
+                        <div class="stat panel">
+                            <b>18</b>
+                            <span>Активных услуг</span>
+                        </div>
+                        <div class="stat panel">
+                            <b>142</b>
+                            <span>Всего заявок</span>
+                        </div>
+                        <div class="stat panel">
+                            <b>96</b>
+                            <span>Клиентов</span>
+                        </div>
+                        <div class="stat panel">
+                            <b>184 500 ₽</b>
+                            <span>Выручка за месяц</span>
+                        </div>
+                    </div>
+
+                    <div class="admin_head">
+                        <h1 class="title title_left">Услуги</h1>
+                        <a class="bttn" href="admin-service-form.html">Добавить услугу</a>
+                    </div>
+
+                    <div class="orders_wrap">
+                        <table class="orders">
+                            <thead>
+                                <tr>
+                                    <th>Код</th>
+                                    <th>Название</th>
+                                    <th>Категория</th>
+                                    <th>Цена</th>
+                                    <th>Статус</th>
+                                    <th><span class="visually_hidden">Действия</span></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>RC-150</td>
+                                    <td class="cell_name">Разовая комплексная чистка пресноводного аквариума</td>
+                                    <td>Разовая чистка</td>
+                                    <td>2 500 ₽</td>
+                                    <td><span class="status status_ok">Активна</span></td>
+                                    <td>
+                                        <div class="row_actions">
+                                            <a class="bttn bttn_sm" href="admin-service-form.html">Редактировать</a>
+                                            <label class="bttn bttn_light bttn_sm" for="modal-delete">Удалить</label>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>EQ-040</td>
+                                    <td class="cell_name">Чистка внешнего фильтра и помпы</td>
+                                    <td>Чистка оборудования</td>
+                                    <td>1 200 ₽</td>
+                                    <td><span class="status status_ok">Активна</span></td>
+                                    <td>
+                                        <div class="row_actions">
+                                            <a class="bttn bttn_sm" href="admin-service-form.html">Редактировать</a>
+                                            <label class="bttn bttn_light bttn_sm" for="modal-delete">Удалить</label>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>AB-200</td>
+                                    <td class="cell_name">Абонемент «Стандарт»: 4 визита в месяц</td>
+                                    <td>Абонентское обслуживание</td>
+                                    <td>7 900 ₽</td>
+                                    <td><span class="status status_ok">Активна</span></td>
+                                    <td>
+                                        <div class="row_actions">
+                                            <a class="bttn bttn_sm" href="admin-service-form.html">Редактировать</a>
+                                            <a class="bttn bttn_light bttn_sm"
+                                                href="admin.html?error#toast-error">Удалить</a>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>RS-300</td>
+                                    <td class="cell_name">Перезапуск аквариума с заменой грунта</td>
+                                    <td>Перезапуск</td>
+                                    <td>6 500 ₽</td>
+                                    <td><span class="status status_off">Скрыта</span></td>
+                                    <td>
+                                        <div class="row_actions">
+                                            <a class="bttn bttn_sm" href="admin-service-form.html">Редактировать</a>
+                                            <label class="bttn bttn_light bttn_sm" for="modal-delete">Удалить</label>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="table_note">Показано 4 из 18 услуг</p>
+                </div>
+            </div>
+        </section>
+
+        <input type="checkbox" id="modal-delete" class="modal_toggle" hidden>
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-delete-title">
+            <label class="modal_overlay" for="modal-delete"></label>
+            <div class="modal_box panel">
+                <label class="modal_close" for="modal-delete" aria-label="Закрыть"><img src="img/close.png" alt=""
+                        class="icon"></label>
+                <h2 id="modal-delete-title">Удалить запись?</h2>
+                <p>Вы уверены, что хотите удалить запись? Это действие нельзя отменить.</p>
+                <div class="modal_btns">
+                    <label class="bttn bttn_light" for="modal-delete">Отмена</label>
+                    <a class="bttn bttn_danger" href="admin.html?deleted#toast-success">Удалить</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="toasts" aria-live="polite">
+            <input type="checkbox" id="toast-success-close" class="toast_toggle" hidden>
+            <div class="toast toast_success" id="toast-success" role="status">
+                <div class="toast_icon"><img src="img/check.jpg" alt="" class="icon"></div>
+                <p class="toast_text">Запись успешно удалена</p>
+                <label class="toast_close" for="toast-success-close" aria-label="Закрыть"><img src="img/close.png"
+                        alt="" class="icon"></label>
+            </div>
+
+            <input type="checkbox" id="toast-error-close" class="toast_toggle" hidden>
+            <div class="toast toast_error" id="toast-error" role="alert">
+                <div class="toast_icon"><img src="img/close.png" alt="" class="icon"></div>
+                <p class="toast_text">Нельзя удалить услугу: по ней есть активные заявки</p>
+                <label class="toast_close" for="toast-error-close" aria-label="Закрыть"><img src="img/close.png" alt=""
+                        class="icon"></label>
+            </div>
+        </div>
+    </main>
+    <!-- main ends -->
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

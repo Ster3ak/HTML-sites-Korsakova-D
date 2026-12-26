@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог услуг — АкваКлир</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/fish1.jpg" type="image/svg+xml">
+</head>
+
+<body class="page-catalog">
+    <div id="header-placeholder"></div>
+
+    <!-- main starts -->
+    <main>
+        <div class="container">
+            <div class="crumbs">
+                <a href="index.html">Главная</a>
+                <span>/</span>
+                <span>Услуги</span>
+            </div>
+            <h1 class="title">Каталог услуг</h1>
+
+            <div class="catalog_box">
+                <input class="catalog_radio" type="radio" name="cat" id="cat-all" checked>
+                <input class="catalog_radio" type="radio" name="cat" id="cat-once">
+                <input class="catalog_radio" type="radio" name="cat" id="cat-sub">
+                <input class="catalog_radio" type="radio" name="cat" id="cat-restart">
+                <input class="catalog_radio" type="radio" name="cat" id="cat-fish">
+                <input class="catalog_radio" type="radio" name="cat" id="cat-equip">
+
+                <form class="filters panel">
+                    <h4 class="filters_first">Тип аквариума</h4>
+                    <label><input type="checkbox" name="type" value="fresh"> Пресноводный</label>
+                    <label><input type="checkbox" name="type" value="sea"> Морской</label>
+                    <label><input type="checkbox" name="type" value="plant"> Травник</label>
+
+                    <h4 class="filters_first">Объём аквариума</h4>
+                    <label><input type="checkbox" name="vol" value="100"> до 100 л</label>
+                    <label><input type="checkbox" name="vol" value="300"> 100–300 л</label>
+                    <label><input type="checkbox" name="vol" value="600"> 300–600 л</label>
+                    <label><input type="checkbox" name="vol" value="900"> от 600 л</label>
+
+                    <h4 class="filters_first">Формат</h4>
+                    <label><input type="checkbox" name="fmt" value="once"> Разовый выезд</label>
+                    <label><input type="checkbox" name="fmt" value="sub"> Регулярный тариф</label>
+
+                    <h4 class="filters_first">Цена, ₽</h4>
+                    <div class="filters_price">
+                        <input class="inp_txt" type="number" name="from" placeholder="от" min="0">
+                        <input class="inp_txt" type="number" name="to" placeholder="до" min="0">
+                    </div>
+
+                    <h4 class="filters_first">Срочность</h4>
+                    <label><input type="checkbox" name="urgent" value="1"> Доступно для срочного выезда</label>
+
+                    <div class="filters_btns">
+                        <button class="bttn" type="button">Применить</button>
+                        <button class="bttn bttn_light" type="reset">Сбросить</button>
+                    </div>
+                </form>
+
+                <!-- services starts -->
+                <section class="catalog_content">
+                    <div class="catalog_top">
+                        <div class="catalog_tabs" role="group" aria-label="Категория услуги">
+                            <label for="cat-all">Все</label>
+                            <label for="cat-once">Разовая чистка</label>
+                            <label for="cat-sub">Абонентское обслуживание</label>
+                            <label for="cat-restart">Перезапуск</label>
+                            <label for="cat-fish">Лечение рыб</label>
+                            <label for="cat-equip">Чистка оборудования</label>
+                        </div>
+                        <label>
+                            <select class="catalog_select">
+                                <option value="pop">По популярности</option>
+                                <option value="asc">Цена: по возрастанию</option>
+                                <option value="desc">Цена: по убыванию</option>
+                                <option value="name">По названию</option>
+                            </select>
+                        </label>
+                    </div>
+
+                    <div class="cards catalog_cards">
+                        <div class="card" data-cat="once">
+                            <img src="img/card1.jpg" alt="Чистка пресноводного аквариума">
+                            <div class="card_info">
+                                <h3>Разовая комплексная чистка пресноводного аквариума</h3>
+                                <p class="card_meta">До 150 л. Разовый выезд ~1,5 часа</p>
+                                <div class="card_bottom">
+                                    <p class="card_price">2 500 ₽</p>
+                                    <a class="bttn" href="service.html">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card" data-cat="once">
+                            <img src="img/card4.jpg" alt="Чистка морского аквариума">
+                            <div class="card_info">
+                                <h3>Разовая чистка морского аквариума</h3>
+                                <p class="card_meta">До 300 л. Разовый выезд ~2,5 часа</p>
+                                <div class="card_bottom">
+                                    <p class="card_price">4 800 ₽</p>
+                                    <a class="bttn" href="service.html">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card" data-cat="once">
+                            <img src="img/card3.jpg" alt="Чистка травника">
+                            <div class="card_info">
+                                <h3>Чистка травника с обрезкой растений</h3>
+                                <p class="card_meta">До 200 л. Разовый выезд ~2 часа</p>
+                                <div class="card_bottom">
+                                    <p class="card_price">3 400 ₽</p>
+                                    <a class="bttn" href="service.html">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card" data-cat="sub">
+                            <img src="img/card2.jpg" alt="Абонемент Стандарт">
+                            <div class="card_info">
+                                <h3>Абонемент «Стандарт»: 4 визита в месяц</h3>
+                                <p class="card_meta">До 200 л. Регулярный тариф на месяц</p>
+                                <div class="card_bottom">
+                                    <p class="card_price">7 900 ₽</p>
+                                    <a class="bttn" href="service.html">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card" data-cat="sub">
+                            <img src="img/card5.jpg" alt="Абонемент Морской">
+                            <div class="card_info">
+                                <h3>Абонемент «Морской»: 2 визита в месяц</h3>
+                                <p class="card_meta">До 500 л. Регулярный тариф на месяц</p>
+                                <div class="card_bottom">
+                                    <p class="card_price">11 500 ₽</p>
+                                    <a class="bttn" href="service.html">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card" data-cat="restart">
+                            <img src="img/card6.jpg" alt="Перезапуск аквариума">
+                            <div class="card_info">
+                                <h3>Перезапуск пресноводного аквариума с нуля</h3>
+                                <p class="card_meta">До 300 л. Разовый выезд ~5 часов</p>
+                                <div class="card_bottom">
+                                    <p class="card_price">9 900 ₽</p>
+                                    <a class="bttn" href="service.html">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card" data-cat="fish">
+                            <img src="img/card7.jpg" alt="Лечение рыб">
+                            <div class="card_info">
+                                <h3>Диагностика воды и лечение рыб</h3>
+                                <p class="card_meta">До 100 л. Разовый выезд ~1 час</p>
+                                <div class="card_bottom">
+                                    <p class="card_price">1 800 ₽</p>
+                                    <a class="bttn" href="service.html">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card" data-cat="equip">
+                            <img src="img/card8.jpg" alt="Чистка фильтра">
+                            <div class="card_info">
+                                <h3>Чистка внешнего фильтра и помпы</h3>
+                                <p class="card_meta">Любой объём. Разовый выезд ~40 минут</p>
+                                <div class="card_bottom">
+                                    <p class="card_price">1 200 ₽</p>
+                                    <a class="bttn" href="service.html">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card" data-cat="once">
+                            <img src="img/card9.jpg" alt="Чистка стёкол">
+                            <div class="card_info">
+                                <h3>Чистка стёкол и декора</h3>
+                                <p class="card_meta">До 100 л. Разовый выезд ~1 час</p>
+                                <div class="card_bottom">
+                                    <p class="card_price">1 500 ₽</p>
+                                    <a class="bttn" href="service.html">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card" data-cat="once">
+                            <img src="img/card10.jpg" alt="Чистка крупного аквариума">
+                            <div class="card_info">
+                                <h3>Разовая чистка крупного морского аквариума</h3>
+                                <p class="card_meta">От 600 л. Разовый выезд ~4 часа</p>
+                                <div class="card_bottom">
+                                    <p class="card_price">8 900 ₽</p>
+                                    <a class="bttn" href="service.html">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card" data-cat="sub">
+                            <img src="img/card12.png" alt="Абонемент Травник">
+                            <div class="card_info">
+                                <h3>Абонемент «Травник»: 3 визита в месяц</h3>
+                                <p class="card_meta">До 200 л. Регулярный тариф на месяц</p>
+                                <div class="card_bottom">
+                                    <p class="card_price">8 400 ₽</p>
+                                    <a class="bttn" href="service.html">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card" data-cat="restart">
+                            <img src="img/card13.jpg" alt="Перезапуск морского аквариума">
+                            <div class="card_info">
+                                <h3>Перезапуск морского аквариума</h3>
+                                <p class="card_meta">До 500 л. Разовый выезд ~8 часов</p>
+                                <div class="card_bottom">
+                                    <p class="card_price">14 500 ₽</p>
+                                    <a class="bttn" href="service.html">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- services ends -->
+            </div>
+        </div>
+    </main>
+    <!-- main ends -->
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

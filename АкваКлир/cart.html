@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина — АкваКлир</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/fish1.jpg" type="image/svg+xml">
+</head>
+
+<body class="page-cart role_client">
+    <div id="header-placeholder"></div>
+
+    <!-- main starts -->
+    <main>
+        <!--  добавить section классу cart_empty и список скроется, появится блок .empty -->
+        <section class="cart container ">
+            <h1 class="title">Корзина</h1>
+
+            <div class="cart_full">
+                <div class="cart_list">
+                    <article class="cart_item panel">
+                        <div class="cart_info">
+                            <h3>Разовая комплексная чистка пресноводного аквариума</h3>
+                            <p class="cart_code">Код тарифа: RC-150 · до 150 л</p>
+                        </div>
+                        <p class="cart_price">2 500 ₽</p>
+                        <div class="counter">
+                            <button type="button" aria-label="Уменьшить количество">—</button>
+                            <span>1</span>
+                            <button type="button" aria-label="Увеличить количество">➕︎</button>
+                        </div>
+                        <p class="cart_sum">2 500 ₽</p>
+                        <button class="bttn bttn_light" type="button">
+                            <img src="img/close.png" alt="" class="icon">
+                            Удалить
+                        </button>
+                    </article>
+
+                    <article class="cart_item panel">
+                        <div class="cart_info">
+                            <h3>Чистка внешнего фильтра и помпы</h3>
+                            <p class="cart_code">Код тарифа: EQ-040 · любой объём</p>
+                        </div>
+                        <p class="cart_price">1 200 ₽</p>
+                        <div class="counter">
+                            <button type="button" aria-label="Уменьшить количество">—</button>
+                            <span>1</span>
+                            <button type="button" aria-label="Увеличить количество">➕︎</button>
+                        </div>
+                        <p class="cart_sum">1 200 ₽</p>
+                        <button class="bttn bttn_light" type="button">
+                            <img src="img/close.png" alt="" class="icon">
+                            Удалить
+                        </button>
+                    </article>
+                </div>
+
+                <div class="cart_total">
+                    <p class="cart_total_sum">Итого: 3 700 ₽</p>
+                    <div class="cart_btns">
+                        <a class="bttn bttn_light" href="catalog.html">Выбрать другие услуги</a>
+                        <a class="bttn" href="checkout.html">Оформить заявку</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- empty state -->
+            <div class="empty panel">
+                <img src="img/close.png" alt="">
+                <h2>Корзина пуста</h2>
+                <p>Добавьте услуги из каталога, чтобы оформить заявку на выезд</p>
+                <a class="bttn" href="catalog.html">Перейти в каталог услуг</a>
+            </div>
+        </section>
+    </main>
+    <!-- main ends -->
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

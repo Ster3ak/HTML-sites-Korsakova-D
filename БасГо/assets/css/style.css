@@ -1,0 +1,836 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url(/assets/fonts/Montserrat.ttf);
+}
+
+@font-face {
+    font-family: 'OpenSans';
+    src: url(/assets/fonts/OpenSans.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --white: #ffffff;
+    --gray-100: #e6edf2;
+    --gray-200: #e2e0e0;
+    --gray-500: #636363;
+    --red-50: #f6e9e9;
+    --red-900: #8d1716;
+    --red-700: #9f2929;
+    --red-500: #b13b3c;
+    --ink-900: #273738;
+
+
+}
+
+body {
+    min-width: 1240px;
+    background: var(--white);
+    color: var(--ink-900);
+    font-family: 'OpenSans';
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.bttn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 26px;
+    border: 2px solid var(--red-500);
+    border-radius: 12px;
+    background-color: var(--red-500);
+    color: var(--white);
+    font-family: 'Montserrat';
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.bttn:hover {
+    border-color: var(--red-900);
+    background-color: var(--red-900);
+}
+
+a {
+    color: var(--ink-900);
+    text-decoration: none;
+}
+
+.eyebrow {
+    margin-bottom: 12px;
+    color: var(--red-700);
+    font-family: 'Montserrat';
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.vh {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+}
+
+ul {
+    list-style: none;
+}
+
+/* header starts */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    border-bottom: 1px solid var(--gray-200);
+    background-color: var(--white);
+}
+
+.header_box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    height: 88px;
+}
+
+.header_logo {
+    width: auto;
+    height: 44px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    font-family: 'Montserrat';
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.5s;
+    color: inherit;
+}
+
+nav a:hover {
+    color: var(--red-500);
+}
+
+.nav_right {
+    display: flex;
+    gap: 10px;
+}
+
+.header_phone {
+    display: flex;
+    align-items: center;
+    font-family: 'Montserrat';
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.header .bttn {
+    padding: 12px 22px;
+}
+
+/* header ends */
+
+/* main starts */
+
+main {
+    background: linear-gradient(to right, rgba(30, 30, 30, 0.85) 0%, rgba(30, 30, 30, 0) 60%), url(/assets/img/main.jpg) center / cover no-repeat;
+    color: var(--white);
+}
+
+.main_box {
+    padding-top: 110px;
+    padding-bottom: 60px;
+}
+
+.main_text {
+    max-width: 440px;
+}
+
+.main_text h1 {
+    margin-bottom: 24px;
+    font-size: 56px;
+    font-weight: 800;
+}
+
+.main_text h1 span {
+    color: var(--red-500);
+}
+
+.main_text p {
+    max-width: 540px;
+    margin-bottom: 36px;
+    font-size: 18px;
+}
+
+/* about starts */
+
+.about {
+    padding-top: 80px;
+    padding-bottom: 110px;
+}
+
+.about_box {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.about_text {
+    flex: 1;
+}
+
+.about_text h1 {
+    margin-bottom: 20px;
+    font-weight: 800;
+    font-size: 36px;
+    font-family: 'Montserrat';
+}
+
+.about_text p {
+    margin-bottom: 16px;
+}
+
+.about_list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.about_list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+}
+
+.about_photo {
+    position: relative;
+    width: 560px;
+    height: 420px;
+    flex-shrink: 0;
+}
+
+.about_photo img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 32px;
+
+}
+
+.about_photo::before {
+    content: '';
+    position: absolute;
+    top: -24px;
+    right: -24px;
+    width: 72%;
+    height: 72%;
+    border-radius: 40px;
+    background-color: var(--red-500);
+
+}
+
+.about_photo:hover::before {
+    transform: translate(10px, -10px) scale(1.03);
+    transition: 0.5s;
+}
+
+.about_photo:hover img {
+    transform: translate(-8px, 8px);
+    transition: 0.5s;
+}
+
+/* about stops */
+
+/* advantages starts */
+
+.advantages {
+    padding: 60px;
+    background: #f3f3f3;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.advantages_text {
+    margin-bottom: 20px;
+}
+
+.advantages_text h1 {
+    font-weight: 800;
+    font-size: 36px;
+    font-family: 'Montserrat';
+}
+
+.advantages_text p {
+    max-width: 640px;
+    margin-top: 10px;
+    color: var(--gray-500);
+    font-size: 18px;
+}
+
+.adv {
+    position: relative;
+    width: 274px;
+    height: 294px;
+    padding: 32px 28px;
+    border-radius: 20px;
+    transition: transform 0.5s;
+}
+
+.cards_4 {
+    position: relative;
+    z-index: 1;
+}
+
+.adv::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 1px solid var(--gray-200);
+    border-radius: 20px;
+    background-color: var(--white);
+    z-index: -1;
+}
+
+.adv::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 72%;
+    height: 72%;
+    border-radius: 24px;
+    background-color: var(--red-500);
+    z-index: -2;
+    transition: transform 0.5s;
+}
+
+.adv:hover {
+    transform: translate(-8px, 8px);
+}
+
+.adv:hover::before {
+    transform: translate(10px, -10px) scale(1.03);
+}
+
+.adv_icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 20px;
+    border-radius: 16px;
+    background-color: var(--red-50);
+}
+
+.adv_icon img {
+    width: 32px;
+    height: 32px;
+}
+
+.adv h3 {
+    margin-bottom: 10px;
+    font-family: 'Montserrat';
+    line-height: 1.2;
+}
+
+.adv p {
+    color: var(--gray-500);
+}
+
+
+.stats {
+    display: flex;
+    gap: 32px;
+    margin-top: 40px;
+    padding: 44px 48px;
+    border-radius: 20px;
+    background-color: var(--red-900);
+    color: var(--white);
+}
+
+.stat {
+    flex: 1;
+}
+
+.stat_visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    background-color: var(--white);
+}
+
+.stat_num {
+    margin-bottom: 4px;
+    font-family: 'Montserrat';
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.stat_text {
+    color: var(--red-50);
+}
+
+/* advantages ends */
+
+/* catalog starts */
+
+.catalog {
+    padding-top: 70px;
+    padding-bottom: 110px;
+}
+
+.catalog_text h1 {
+    font-weight: 800;
+    font-size: 36px;
+    font-family: 'Montserrat';
+}
+
+.catalog_text p {
+    max-width: 640px;
+    margin-top: 10px;
+    color: var(--gray-500);
+    font-size: 18px;
+}
+
+.catalog_block {
+    position: relative;
+}
+
+.filter {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 32px;
+    margin-top: 32px;
+}
+
+.filter label {
+    padding: 12px 24px;
+    border-radius: 12px;
+    background-color: var(--gray-200);
+    font-family: 'Montserrat';
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.filter label:hover {
+    background-color: var(--gray-100);
+}
+
+#f-all:checked~.filter label[for="f-all"],
+#f-eco:checked~.filter label[for="f-eco"],
+#f-comfort:checked~.filter label[for="f-comfort"],
+#f-business:checked~.filter label[for="f-business"] {
+    background-color: var(--red-500);
+    color: var(--white);
+}
+
+#f-all:focus-visible~.filter label[for="f-all"],
+#f-eco:focus-visible~.filter label[for="f-eco"],
+#f-comfort:focus-visible~.filter label[for="f-comfort"],
+#f-business:focus-visible~.filter label[for="f-business"] {
+    outline: 2px solid var(--ink-900);
+}
+
+#f-eco:checked~.cards .card:not(.eco),
+#f-comfort:checked~.cards .card:not(.comfort),
+#f-business:checked~.cards .card:not(.business) {
+    display: none;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 30px;
+}
+
+.cards_3 .card {
+    width: 380px;
+    height: 410px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--gray-200);
+    border-radius: 20px;
+    background-color: var(--white);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    background-color: var(--gray-100);
+    object-fit: cover;
+}
+
+.card_body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 24px;
+}
+
+.card_type {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--gray-500);
+    font-size: 14px;
+}
+
+.tag {
+    padding: 4px 12px;
+    border-radius: 8px;
+    background-color: var(--red-50);
+    color: var(--red-700);
+    font-family: 'Montserrat';
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.card h3 {
+    margin: 14px 0 20px;
+}
+
+.card_bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+}
+
+.card_price {
+    color: var(--red-700);
+    font-family: 'Montserrat';
+    font-size: 26px;
+    font-weight: 800;
+}
+
+/* catalog ends */
+
+/* review starts */
+
+.review {
+    padding-top: 70px;
+    padding-bottom: 70px;
+    background-color: var(--red-900);
+    color: var(--white);
+}
+
+.review_box {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.reviews_text h1 {
+    font-weight: 900;
+    font-size: 40px;
+    font-family: 'Montserrat';
+}
+
+.reviews_text p {
+    max-width: 640px;
+    margin-top: 10px;
+    color: var(--red-50);
+    font-size: 18px;
+}
+
+.reviews_text span {
+    color: var(--red-50);
+}
+
+.slider {
+    flex-shrink: 0;
+    width: 760px;
+}
+
+.slider_view {
+    overflow: hidden;
+    border-radius: 28px;
+}
+
+.slider_track {
+    display: flex;
+    width: 400%;
+    margin-left: 0;
+    transition: margin-left 0.5s;
+}
+
+#rv2:checked~.slider_view .slider_track {
+    margin-left: -100%;
+}
+
+#rv3:checked~.slider_view .slider_track {
+    margin-left: -200%;
+}
+
+#rv4:checked~.slider_view .slider_track {
+    margin-left: -300%;
+}
+
+.review_card {
+    display: flex;
+    flex: 0 0 25%;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 300px;
+    padding: 36px;
+    background-color: var(--white);
+    color: var(--ink-900);
+}
+
+.review_main {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+.review_ava {
+    flex-shrink: 0;
+    width: 128px;
+    height: 128px;
+    object-fit: cover;
+    border-radius: 20px;
+
+}
+
+.stars {
+    width: 130px;
+    height: 24px;
+}
+
+.review_text {
+    margin: 14px 0 20px;
+    font-size: 18px;
+}
+
+.review_name {
+    font-family: 'Montserrat';
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.review_meta {
+    color: var(--gray-500);
+    font-size: 14px;
+}
+
+.slider_dots {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.slider_dots label {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--red-700);
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#rv1:checked~.slider_dots label[for="rv1"],
+#rv2:checked~.slider_dots label[for="rv2"],
+#rv3:checked~.slider_dots label[for="rv3"],
+#rv4:checked~.slider_dots label[for="rv4"] {
+    background-color: var(--white);
+}
+
+/* review ends */
+
+/* contacts starts  */
+
+.contacts {
+    margin: 70px 0 110px 0;
+}
+
+.contacts_text {
+    margin-bottom: 20px;
+}
+
+.contacts_text h1 {
+    font-weight: 800;
+    font-size: 36px;
+    font-family: 'Montserrat';
+}
+
+.contacts_text p {
+    max-width: 640px;
+    margin-top: 10px;
+    color: var(--gray-500);
+    font-size: 18px;
+}
+
+.contacts_block {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.contacts_list {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-shrink: 0;
+    flex-direction: column;
+    gap: 16px;
+    width: 480px;
+}
+
+.contacts_list li {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 24px;
+    border: 1px solid var(--gray-200);
+    border-radius: 20px;
+}
+
+.contacts_list li:hover {
+    transform: translateX(-8px);
+}
+
+.contacts_icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    background-color: var(--red-50);
+}
+
+.contacts_icon img {
+    height: 28px;
+    width: 28px;
+}
+
+.contacts_list span {
+    display: block;
+    color: var(--gray-500);
+    font-size: 14px;
+}
+
+.contacts_list p {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.contacts_list a:hover {
+    color: var(--red-500);
+}
+
+.contacts_map {
+    flex: 1;
+    min-height: 440px;
+    overflow: hidden;
+    border: 1px solid var(--gray-200);
+    border-radius: 20px;
+    background-color: var(--gray-100);
+}
+
+.contacts_map iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 440px;
+    border: 0;
+}
+
+/* contacts ends */
+
+/* footer starts */
+
+.footer {
+    padding: 40px 0;
+    background-color: var(--ink-900);
+    color: var(--gray-100);
+}
+
+.footer_box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer_box img {
+    width: auto;
+    height: 48px;
+}
+
+.footer_author {
+    color: var(--white);
+    font-size: 16px;
+    text-align: right;
+}
+
+/* footer ends */
+
+/* up bttn starts */
+
+.up {
+    position: fixed;
+    right: 32px;
+    bottom: 32px;
+    z-index: 60;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    background-color: var(--red-500);
+}
+
+.up:hover {
+    background-color: var(--red-900);
+}
+
+/* up bttn ends */

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель: заявки — АкваКлир</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/fish1.jpg" type="image/svg+xml">
+</head>
+
+<body class="page-admin-orders role_admin">
+    <div id="header-placeholder"></div>
+
+    <!-- main starts -->
+    <main>
+        <section class="admin section">
+            <div class="admin_box container">
+                <div id="sidebar-placeholder"></div>
+
+                <div class="admin_content">
+                    <div class="admin_head">
+                        <h1 class="title title_left">Заявки</h1>
+                        <form class="toolbar" action="admin-orders.html" method="get">
+                            <input class="inp_txt" type="search" name="q" placeholder="Поиск по номеру"
+                                aria-label="Поиск по номеру">
+                            <select class="inp_txt" name="status" aria-label="Фильтр по статусу">
+                                <option>Все статусы</option>
+                                <option>Новая</option>
+                                <option>В работе</option>
+                                <option>Выполнена</option>
+                                <option>Отменена</option>
+                            </select>
+                        </form>
+                    </div>
+
+                    <div class="orders_wrap">
+                        <table class="orders">
+                            <thead>
+                                <tr>
+                                    <th>Номер</th>
+                                    <th>Дата</th>
+                                    <th>Заказчик</th>
+                                    <th>Сумма</th>
+                                    <th>Статус</th>
+                                    <th>Сменить статус</th>
+                                    <th><span class="visually_hidden">Действия</span></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="order_num">№1024</td>
+                                    <td>12.11.2026</td>
+                                    <td class="order_orderer">Настя А. А.</td>
+                                    <td class="order_sum">3 700 ₽</td>
+                                    <td><span class="badge badge_new">Новая</span></td>
+                                    <td><select class="inp_txt select_inline" aria-label="Сменить статус заявки №1024">
+                                            <option selected>Новая</option>
+                                            <option>В работе</option>
+                                            <option>Выполнена</option>
+                                            <option>Отменена</option>
+                                        </select></td>
+                                    <td class="order_actions">
+                                        <div class="row_actions">
+                                            <a class="bttn bttn_light bttn_sm" href="#order-card"> Состав</a>
+                                            <label class="bttn bttn_light bttn_sm" for="modal-delete"> Удалить</label>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="order_num">№1023</td>
+                                    <td>11.11.2026</td>
+                                    <td class="order_orderer">Петрова А. С.</td>
+                                    <td class="order_sum">2 500 ₽</td>
+                                    <td><span class="badge badge_work">В работе</span></td>
+                                    <td><select class="inp_txt select_inline" aria-label="Сменить статус заявки №1023">
+                                            <option>Новая</option>
+                                            <option selected>В работе</option>
+                                            <option>Выполнена</option>
+                                            <option>Отменена</option>
+                                        </select></td>
+                                    <td class="order_actions">
+                                        <div class="row_actions">
+                                            <a class="bttn bttn_light bttn_sm" href="#order-card"> Состав</a>
+                                            <label class="bttn bttn_light bttn_sm" for="modal-delete"> Удалить</label>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="order_num">№1022</td>
+                                    <td>10.11.2026</td>
+                                    <td class="order_orderer">Смирнов Д. А.</td>
+                                    <td class="order_sum">7 900 ₽</td>
+                                    <td><span class="badge badge_work">В работе</span></td>
+                                    <td><select class="inp_txt select_inline" aria-label="Сменить статус заявки №1022">
+                                            <option>Новая</option>
+                                            <option selected>В работе</option>
+                                            <option>Выполнена</option>
+                                            <option>Отменена</option>
+                                        </select></td>
+                                    <td class="order_actions">
+                                        <div class="row_actions">
+                                            <a class="bttn bttn_light bttn_sm" href="#order-card"> Состав</a>
+                                            <a class="bttn bttn_light bttn_sm"
+                                                href="admin-orders.html?error#toast-error"> Удалить</a>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="order_num">№1021</td>
+                                    <td>08.11.2026</td>
+                                    <td class="order_orderer">Кузнецова Е. В.</td>
+                                    <td class="order_sum">1 200 ₽</td>
+                                    <td><span class="badge badge_done">Выполнена</span></td>
+                                    <td><select class="inp_txt select_inline" aria-label="Сменить статус заявки №1021">
+                                            <option>Новая</option>
+                                            <option>В работе</option>
+                                            <option selected>Выполнена</option>
+                                            <option>Отменена</option>
+                                        </select></td>
+                                    <td class="order_actions">
+                                        <div class="row_actions">
+                                            <a class="bttn bttn_light bttn_sm" href="#order-card"> Состав</a>
+                                            <label class="bttn bttn_light bttn_sm" for="modal-delete"> Удалить</label>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="order_num">№1020</td>
+                                    <td>05.11.2026</td>
+                                    <td class="order_orderer">Сафин Р. Р.</td>
+                                    <td class="order_sum">1 800 ₽</td>
+                                    <td><span class="badge badge_cancel">Отменена</span></td>
+                                    <td><select class="inp_txt select_inline" aria-label="Сменить статус заявки №1020">
+                                            <option>Новая</option>
+                                            <option>В работе</option>
+                                            <option>Выполнена</option>
+                                            <option selected>Отменена</option>
+                                        </select></td>
+                                    <td class="order_actions">
+                                        <div class="row_actions">
+                                            <a class="bttn bttn_light bttn_sm" href="#order-card"> Состав</a>
+                                            <label class="bttn bttn_light bttn_sm" for="modal-delete"> Удалить</label>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="table_note">Показано 5 из 142 заявок</p>
+
+                    <!-- order card starts -->
+                    <h2 class="admin_subtitle" id="order-card">Карточка заявки №1024</h2>
+                    <div class="order_card panel">
+                        <div class="order_grid">
+                            <div class="order_col">
+                                <h4>Услуги:</h4>
+                                <p>Разовая комплексная чистка пресноводного аквариума × 1 — 2 500 ₽<br>Чистка внешнего
+                                    фильтра и помпы × 1 — 1 200 ₽</p>
+                                <h4>Контакты:</h4>
+                                <p>Настя<br>+7 (843) 555-34-89<br>Nasta_111@mail.ru</p>
+                            </div>
+                            <div class="order_col">
+                                <h4>Формат и дата выезда:</h4>
+                                <p>Выезд на объект, 15.11.2026, 14:00</p>
+                                <h4>Адрес объекта:</h4>
+                                <p>г. Казань, ул. Декабристов, д. 131</p>
+                                <h4>Комментарий клиента:</h4>
+                                <p>Есть домофон, звонить за 30 минут</p>
+                            </div>
+                        </div>
+
+                        <form class="order_status" action="admin-orders.html" method="get">
+                            <h4>Смена статуса:</h4>
+                            <div class="status_pick">
+                                <input class="pick_radio" type="radio" name="status" id="st-0" checked>
+                                <label for="st-0">Новая</label>
+                                <input class="pick_radio" type="radio" name="status" id="st-1">
+                                <label for="st-1">В работе</label>
+                                <input class="pick_radio" type="radio" name="status" id="st-2">
+                                <label for="st-2">Выполнена</label>
+                                <input class="pick_radio" type="radio" name="status" id="st-3">
+                                <label for="st-3">Отменена</label>
+                            </div>
+                            <button class="bttn bttn_sm" type="submit">Сохранить статус</button>
+                        </form>
+                    </div>
+                    <!-- order card ends -->
+                </div>
+            </div>
+        </section>
+
+        <input type="checkbox" id="modal-delete" class="modal_toggle" hidden>
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-delete-title">
+            <label class="modal_overlay" for="modal-delete"></label>
+            <div class="modal_box panel">
+                <label class="modal_close" for="modal-delete" aria-label="Закрыть"><img src="img/close.png" alt=""
+                        class="icon"></label>
+                <h2 id="modal-delete-title">Удалить запись?</h2>
+                <p>Вы уверены, что хотите удалить запись? Это действие нельзя отменить.</p>
+                <div class="modal_btns">
+                    <label class="bttn bttn_light" for="modal-delete">Отмена</label>
+                    <a class="bttn bttn_danger" href="admin-orders.html?deleted#toast-success">Удалить</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="toasts" aria-live="polite">
+            <input type="checkbox" id="toast-success-close" class="toast_toggle" hidden>
+            <div class="toast toast_success" id="toast-success" role="status">
+                <div class="toast_icon"><img src="img/check.png" alt="" class="icon"></div>
+                <p class="toast_text">Запись успешно удалена</p>
+                <label class="toast_close" for="toast-success-close" aria-label="Закрыть"><img src="img/close.png"
+                        alt="" class="icon"></label>
+            </div>
+
+            <input type="checkbox" id="toast-error-close" class="toast_toggle" hidden>
+            <div class="toast toast_error" id="toast-error" role="alert">
+                <div class="toast_icon"><img src="img/close.png" alt="" class="icon"></div>
+                <p class="toast_text">Нельзя удалить заявку, которая находится в работе</p>
+                <label class="toast_close" for="toast-error-close" aria-label="Закрыть"><img src="img/close.png" alt=""
+                        class="icon"></label>
+            </div>
+        </div>
+    </main>
+    <!-- main ends -->
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

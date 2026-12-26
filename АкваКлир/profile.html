@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль — АкваКлир</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/fish1.jpg" type="image/svg+xml">
+</head>
+
+<body class="page-profile role_client">
+    <div id="header-placeholder"></div>
+
+    <!-- main starts -->
+    <main>
+        <section class="profile container">
+            <h1 class="title">Профиль</h1>
+
+            <div class="profile_box">
+                <!-- personal starts -->
+                <form class="profile_form panel" action="profile.html" method="get" novalidate>
+                    <h2>Личные данные</h2>
+
+                    <div class="field">
+                        <label for="name">Имя</label>
+                        <input class="inp_txt" type="text" id="name" name="name" value="Настя" required>
+                        <p class="inp_hint"></p>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Электронная почта</label>
+                        <input class="inp_txt" type="email" id="email" name="email" value="Nasta_111@mail.ru" required>
+                        <p class="inp_hint"></p>
+                    </div>
+
+                    <div class="field">
+                        <label for="phone">Телефон</label>
+                        <input class="inp_txt" type="tel" id="phone" name="phone" value="+7 (843) 555-34-89">
+                        <p class="inp_hint"></p>
+                    </div>
+
+                    <button class="bttn bttn_full" type="submit">Сохранить</button>
+                    <a class="bttn bttn_light bttn_full profile_logout" href="index.html">
+                        <img src="img/log-out.png" alt="" class="icon">
+                        Выйти из аккаунта
+                    </a>
+                </form>
+                <!-- personal ends -->
+
+                <!-- orders starts -->
+                <!-- добавить этому блоку класс orders_empty и таблица скроется, появится .empty -->
+                <div class="profile_orders ">
+                    <h2>История заявок</h2>
+
+                    <div class="orders_wrap">
+                        <table class="orders">
+                            <thead>
+                                <tr>
+                                    <th>Номер</th>
+                                    <th>Дата</th>
+                                    <th>Сумма</th>
+                                    <th>Статус</th>
+                                    <th><span class="visually_hidden">Действия</span></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>№1024</td>
+                                    <td>12.11.2026</td>
+                                    <td>3 700 ₽</td>
+                                    <td><span class="badge badge_new">Новая</span></td>
+                                    <td><label class="orders_link" for="order-1024">Состав заявки</label></td>
+                                </tr>
+                                <tr>
+                                    <td>№1019</td>
+                                    <td>05.11.2026</td>
+                                    <td>7 900 ₽</td>
+                                    <td><span class="badge badge_work">В работе</span></td>
+                                    <td><label class="orders_link" for="order-1019">Состав заявки</label></td>
+                                </tr>
+                                <tr>
+                                    <td>№1007</td>
+                                    <td>21.10.2026</td>
+                                    <td>2 500 ₽</td>
+                                    <td><span class="badge badge_done">Выполнена</span></td>
+                                    <td><label class="orders_link" for="order-1007">Состав заявки</label></td>
+                                </tr>
+                                <tr>
+                                    <td>№1002</td>
+                                    <td>14.10.2026</td>
+                                    <td>1 800 ₽</td>
+                                    <td><span class="badge badge_cancel">Отменена</span></td>
+                                    <td><label class="orders_link" for="order-1002">Состав заявки</label></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- empty state -->
+                    <div class="empty panel">
+                        <img src="img/close.png" alt="">
+                        <h3>Заявок пока нет</h3>
+                        <p>Выберите услугу в каталоге и оформите первую заявку</p>
+                        <a class="bttn" href="catalog.html">Перейти в каталог услуг</a>
+                    </div>
+                </div>
+                <!-- orders ends -->
+            </div>
+        </section>
+
+        <input type="checkbox" id="order-1024" class="modal_toggle" hidden>
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="order-1024-title">
+            <label class="modal_overlay" for="order-1024"></label>
+            <div class="modal_box panel">
+                <label class="modal_close" for="order-1024" aria-label="Закрыть"><img src="img/close.png" alt=""
+                        class="icon"></label>
+                <h2 id="order-1024-title">Заявка №1024</h2>
+                <p><span class="badge badge_new">Новая</span></p>
+                <ul class="modal_list">
+                    <li><span>Разовая комплексная чистка пресноводного аквариума × 1</span><b>2 500 ₽</b></li>
+                    <li><span>Чистка внешнего фильтра и помпы × 1</span><b>1 200 ₽</b></li>
+                </ul>
+                <p class="modal_note">Адрес: Казань, ул. Декабристов, д. 131</p>
+                <p class="modal_sum">Итого: 3 700 ₽</p>
+                <label class="bttn bttn_light" for="order-1024">Закрыть</label>
+            </div>
+        </div>
+
+        <input type="checkbox" id="order-1019" class="modal_toggle" hidden>
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="order-1019-title">
+            <label class="modal_overlay" for="order-1019"></label>
+            <div class="modal_box panel">
+                <label class="modal_close" for="order-1019" aria-label="Закрыть"><img src="img/close.png" alt=""
+                        class="icon"></label>
+                <h2 id="order-1019-title">Заявка №1019</h2>
+                <p><span class="badge badge_work">В работе</span></p>
+                <ul class="modal_list">
+                    <li><span>Абонемент «Стандарт»: 4 визита в месяц × 1</span><b>7 900 ₽</b></li>
+                </ul>
+                <p class="modal_note">Адрес: Казань, ул. Баумана, д. 10, кв. 25</p>
+                <p class="modal_sum">Итого: 7 900 ₽</p>
+                <label class="bttn bttn_light" for="order-1019">Закрыть</label>
+            </div>
+        </div>
+
+        <input type="checkbox" id="order-1007" class="modal_toggle" hidden>
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="order-1007-title">
+            <label class="modal_overlay" for="order-1007"></label>
+            <div class="modal_box panel">
+                <label class="modal_close" for="order-1007" aria-label="Закрыть"><img src="img/close.png" alt=""
+                        class="icon"></label>
+                <h2 id="order-1007-title">Заявка №1007</h2>
+                <p><span class="badge badge_done">Выполнена</span></p>
+                <ul class="modal_list">
+                    <li><span>Разовая комплексная чистка пресноводного аквариума × 1</span><b>2 500 ₽</b></li>
+                </ul>
+                <p class="modal_note">Адрес: Казань, ул. Баумана, д. 10, кв. 25</p>
+                <p class="modal_sum">Итого: 2 500 ₽</p>
+                <label class="bttn bttn_light" for="order-1007">Закрыть</label>
+            </div>
+        </div>
+
+        <input type="checkbox" id="order-1002" class="modal_toggle" hidden>
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="order-1002-title">
+            <label class="modal_overlay" for="order-1002"></label>
+            <div class="modal_box panel">
+                <label class="modal_close" for="order-1002" aria-label="Закрыть"><img src="img/close.png" alt=""
+                        class="icon"></label>
+                <h2 id="order-1002-title">Заявка №1002</h2>
+                <p><span class="badge badge_cancel">Отменена</span></p>
+                <ul class="modal_list">
+                    <li><span>Диагностика воды и лечение рыб × 1</span><b>1 800 ₽</b></li>
+                </ul>
+                <p class="modal_note">Адрес: Казань, ул. Баумана, д. 10, кв. 25</p>
+                <p class="modal_sum">Итого: 1 800 ₽</p>
+                <label class="bttn bttn_light" for="order-1002">Закрыть</label>
+            </div>
+        </div>
+    </main>
+    <!-- main ends -->
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

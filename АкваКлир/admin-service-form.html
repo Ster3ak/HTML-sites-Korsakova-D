@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Редактирование услуги — АкваКлир</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/fish1.jpg" type="image/svg+xml">
+</head>
+
+<body class="page-admin-form role_admin">
+    <div id="header-placeholder"></div>
+
+    <!-- main starts -->
+    <main>
+        <section class="admin section">
+            <div class="admin_box container">
+                <div id="sidebar-placeholder"></div>
+
+                <div class="admin_content">
+                    <h1 class="title title_left">Редактирование услуги</h1>
+                    <p class="admin_lead">Заполните данные услуги. Изменения появятся в каталоге после сохранения.</p>
+
+                    <form class="service_form panel" action="admin.html" method="get" novalidate>
+                        <div class="form_cols">
+                            <div class="form_col">
+                                <div class="field">
+                                    <label for="s-name">Название услуги</label>
+                                    <textarea class="inp_txt" id="s-name" name="name" rows="3"
+                                        required>Разовая комплексная чистка пресноводного аквариума</textarea>
+                                    <p class="inp_hint"></p>
+                                </div>
+                                <div class="field">
+                                    <label for="s-code">Код тарифа (артикул)</label>
+                                    <input class="inp_txt" type="text" id="s-code" name="code" value="RC-150" required>
+                                    <p class="inp_hint">Код должен быть уникальным</p>
+                                </div>
+                                <div class="field">
+                                    <label for="s-cat">Категория</label>
+                                    <select class="inp_txt" id="s-cat" name="cat">
+                                        <option selected>Разовая чистка</option>
+                                        <option>Абонентское обслуживание</option>
+                                        <option>Перезапуск</option>
+                                        <option>Лечение рыб</option>
+                                        <option>Чистка оборудования</option>
+                                    </select>
+                                    <p class="inp_hint"></p>
+                                </div>
+                                <div class="field">
+                                    <label for="s-type">Тип аквариума</label>
+                                    <select class="inp_txt" id="s-type" name="type">
+                                        <option selected>Пресноводный</option>
+                                        <option>Морской</option>
+                                        <option>Травник</option>
+                                    </select>
+                                    <p class="inp_hint"></p>
+                                </div>
+                                <div class="field">
+                                    <label for="s-vol">Объём аквариума</label>
+                                    <select class="inp_txt" id="s-vol" name="vol">
+                                        <option>до 100 л</option>
+                                        <option selected>до 150 л</option>
+                                        <option>до 200 л</option>
+                                        <option>200–300 л</option>
+                                        <option>300–600 л</option>
+                                        <option>от 600 л</option>
+                                        <option>Любой объём</option>
+                                    </select>
+                                    <p class="inp_hint"></p>
+                                </div>
+                            </div>
+
+                            <div class="form_col">
+                                <div class="field">
+                                    <label for="s-period">Периодичность</label>
+                                    <select class="inp_txt" id="s-period" name="period">
+                                        <option selected>Разовый выезд</option>
+                                        <option>1 раз в неделю</option>
+                                        <option>4 визита в месяц</option>
+                                    </select>
+                                    <p class="inp_hint"></p>
+                                </div>
+                                <div class="field">
+                                    <label for="s-time">Длительность работ</label>
+                                    <input class="inp_txt" type="text" id="s-time" name="time" value="~1,5 часа">
+                                    <p class="inp_hint"></p>
+                                </div>
+                                <div class="field">
+                                    <label for="s-price">Стоимость, ₽</label>
+                                    <input class="inp_txt" type="number" id="s-price" name="price" value="2500" min="1"
+                                        required>
+                                    <p class="inp_hint">Цена должна быть больше 0</p>
+                                </div>
+                                <div class="field">
+                                    <label class="check"><input type="checkbox" name="available" checked> Доступна к
+                                        заказу</label>
+                                </div>
+                                <div class="field">
+                                    <label for="s-photo">Главная фотография (jpg, png, webp)</label>
+                                    <input class="inp_file" type="file" id="s-photo" name="photo"
+                                        accept="image/jpeg,image/png,image/webp">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="s-desc">Чек-лист / описание</label>
+                            <textarea class="inp_txt" id="s-desc" name="desc" rows="5"> </textarea>
+                            <p class="inp_hint"></p>
+                        </div>
+
+                        <div class="field">
+                            <label for="s-more">Дополнительные фото «до и после»</label>
+                            <input class="inp_file" type="file" id="s-more" name="more"
+                                accept="image/jpeg,image/png,image/webp" multiple>
+                        </div>
+
+                        <div class="form_btns">
+                            <button class="bttn" type="submit">Сохранить</button>
+                            <a class="bttn bttn_light" href="admin.html">Отмена</a>
+                            <label class="bttn bttn_light" for="modal-delete"> Удалить услугу</label>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <input type="checkbox" id="modal-delete" class="modal_toggle" hidden>
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-delete-title">
+            <label class="modal_overlay" for="modal-delete"></label>
+            <div class="modal_box panel">
+                <label class="modal_close" for="modal-delete" aria-label="Закрыть"><img src="img/close.png" alt=""
+                        class="icon"></label>
+                <h2 id="modal-delete-title">Удалить запись?</h2>
+                <p>Вы уверены, что хотите удалить запись? Это действие нельзя отменить.</p>
+                <div class="modal_btns">
+                    <label class="bttn bttn_light" for="modal-delete">Отмена</label>
+                    <a class="bttn bttn_danger" href="admin.html?deleted#toast-success">Удалить</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="toasts" aria-live="polite">
+            <input type="checkbox" id="toast-success-close" class="toast_toggle" hidden>
+            <div class="toast toast_success" id="toast-success" role="status">
+                <div class="toast_icon"><img src="img/check.png" alt="" class="icon"></div>
+                <p class="toast_text">Запись успешно удалена</p>
+                <label class="toast_close" for="toast-success-close" aria-label="Закрыть"><img src="img/close.png"
+                        alt="" class="icon"></label>
+            </div>
+
+            <input type="checkbox" id="toast-error-close" class="toast_toggle" hidden>
+            <div class="toast toast_error" id="toast-error" role="alert">
+                <div class="toast_icon"><img src="img/close.png" alt="" class="icon"></div>
+                <p class="toast_text">Нельзя удалить услугу: по ней есть активные заявки</p>
+                <label class="toast_close" for="toast-error-close" aria-label="Закрыть"><img src="img/close.png" alt=""
+                        class="icon"></label>
+            </div>
+        </div>
+    </main>
+    <!-- main ends -->
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

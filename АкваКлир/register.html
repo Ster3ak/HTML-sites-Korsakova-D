@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация — АкваКлир</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/fish1.jpg" type="image/svg+xml">
+</head>
+
+<body>
+    <div id="header-placeholder"></div>
+
+    <!-- main starts -->
+    <main>
+        <section class="auth container">
+            <form class="auth_box panel" action="login.html" method="get" novalidate>
+                <h1 class="auth_title">Регистрация</h1>
+                <p class="auth_text">Создайте аккаунт, чтобы заказывать услуги и отслеживать заявки</p>
+
+                <div class="field">
+                    <label for="name">Имя</label>
+                    <input class="inp_txt" type="text" id="name" name="name" placeholder="Как к вам обращаться"
+                        value="Дарья" required>
+                    <p class="inp_hint"></p>
+                </div>
+
+                <!-- <div class="field">
+                    <label for="name">Имя</label>
+                    <input class="inp_txt inp_ok" type="text" id="name" name="name" placeholder="Как к вам обращаться"
+                        value="Дарья" required>
+                    <p class="inp_hint"></p>
+                </div> -->
+
+                <!-- <div class="field">
+                    <label for="email">Электронная почта</label>
+                    <input class="inp_txt inp_error" type="email" id="email" name="email" placeholder="name@mail.ru" value="test@mail.ru" required>
+                    <p class="inp_hint">Эта почта уже зарегистрирована</p>
+                </div> -->
+
+                <div class="field">
+                    <label for="email">Электронная почта</label>
+                    <input class="inp_txt" type="email" id="email" name="email" placeholder="name@mail.ru"
+                        value="test@mail.ru" required>
+                    <p class="inp_hint"></p>
+                </div>
+
+                <div class="field">
+                    <label for="password">Пароль</label>
+                    <input class="inp_txt" type="password" id="password" name="password"
+                        placeholder="Не менее 8 символов" minlength="8" required>
+                    <p class="inp_hint" data-text="Не менее 8 символов"></p>
+                </div>
+
+                <div class="field">
+                    <label for="confirm">Подтверждение пароля</label>
+                    <input class="inp_txt" type="password" id="confirm" name="confirm" placeholder="Повторите пароль"
+                        required>
+                    <p class="inp_hint"></p>
+                </div>
+
+                <button class="bttn bttn_full" type="submit" disabled>Зарегистрироваться</button>
+
+                <!-- <button class="bttn bttn_full" type="submit">Зарегистрироваться</button> -->
+
+                <p class="auth_link">Уже есть аккаунт? <a href="login.html">Войти</a></p>
+            </form>
+        </section>
+    </main>
+    <!-- main ends -->
+
+    <div id="footer-placeholder"></div>
+    <div id="toast-placeholder"></div>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

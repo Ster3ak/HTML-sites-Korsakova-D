@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление заявки — АкваКлир</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/fish1.jpg" type="image/svg+xml">
+</head>
+
+<body class="page-checkout role_client">
+    <div id="header-placeholder"></div>
+
+    <!-- main starts -->
+    <main>
+        <section class="checkout container">
+            <h1 class="title">Оформление заявки на выезд</h1>
+
+            <div class="checkout_box">
+                <aside class="summary panel">
+                    <h2>Сводка заявки</h2>
+                    <div class="summary_item">
+                        <span>Разовая комплексная чистка пресноводного аквариума × 1</span>
+                        <b>2 500 ₽</b>
+                    </div>
+                    <div class="summary_item">
+                        <span>Чистка внешнего фильтра и помпы × 1</span>
+                        <b>1 200 ₽</b>
+                    </div>
+                    <p class="summary_total">Ориентировочная сумма:<b>3 700 ₽</b></p>
+                    <a class="auth_forgot summary_back" href="cart.html">Изменить состав в корзине</a>
+                </aside>
+
+                <form class="checkout_form panel" action="profile.html" method="get" novalidate>
+                    <div class="field">
+                        <label for="fio">ФИО заказчика</label>
+                        <input class="inp_txt" type="text" id="fio" name="fio" placeholder="Иванов Иван Иванович"
+                            required>
+                        <p class="inp_hint"></p>
+                    </div>
+
+                    <div class="field">
+                        <label for="phone">Контактный телефон</label>
+                        <input class="inp_txt" type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__"
+                            required>
+                        <p class="inp_hint"></p>
+                    </div>
+
+                    <div class="field">
+                        <label for="format">Формат обслуживания</label>
+                        <select class="inp_txt" id="format" name="format">
+                            <option>Выезд специалиста на объект</option>
+                            <option>Консультация и диагностика в офисе</option>
+                        </select>
+                        <p class="inp_hint">Консультация и диагностика доступны в офисе: г. Казань, ул. Декабристов, д.
+                            131, оф. 12</p>
+                    </div>
+
+                    <div class="form_row">
+                        <div class="field">
+                            <label for="date">Желаемая дата визита</label>
+                            <input class="inp_txt" type="date" id="date" name="date" required>
+                            <p class="inp_hint"></p>
+                        </div>
+                        <div class="field">
+                            <label for="time">Время визита</label>
+                            <input class="inp_txt" type="time" id="time" name="time" min="08:00" max="22:00" required>
+                            <p class="inp_hint">Выездная бригада работает с 08:00 до 22:00</p>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="address">Адрес объекта (квартира, офис, ресторан)</label>
+                        <input class="inp_txt" type="text" id="address" name="address"
+                            placeholder="Город, улица, дом, квартира" required>
+                        <p class="inp_hint">Укажите адрес объекта: город, улица, дом</p>
+                    </div>
+
+                    <!-- <div class="field">
+                        <label for="address">Адрес объекта (квартира, офис, ресторан)</label>
+                        <input class="inp_txt inp_error" type="text" id="address" name="address" placeholder="Город, улица, дом, квартира" required>
+                        <p class="inp_hint">Укажите адрес объекта: город, улица, дом</p>
+                    </div> -->
+
+                    <div class="field">
+                        <label for="comment">Комментарий (необязательно)</label>
+                        <textarea class="inp_txt" id="comment" name="comment"
+                            placeholder="Особенности обитателей, проблемы с водой, пропускной режим"></textarea>
+                        <p class="inp_hint"></p>
+                    </div>
+
+                    <button class="bttn bttn_full" type="submit">Подтвердить заявку</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <!-- main ends -->
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>
